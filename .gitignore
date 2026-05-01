@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+.cache/
+*.egg-info/
+*.egg
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Storage (local user data)
+storage/books/*
+storage/audio/*
+storage/covers/*
+storage/cache/*
+storage/sync_maps/*
+!storage/**/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# Tauri
+apps/desktop/src-tauri/target/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/

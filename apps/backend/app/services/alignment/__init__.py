@@ -1,0 +1,41 @@
+from app.services.alignment.anchor_service import (
+    attach_anchor,
+    bulk_ingest_anchors,
+    delete_anchor,
+    find_nearest_segment_by_locator,
+    find_segment_by_time,
+    get_segments_between_times,
+    list_book_anchors,
+    list_chapter_anchors,
+    to_anchor_read,
+    update_anchor,
+)
+from app.services.alignment.auto_alignment import (
+    AlignmentRunSummary,
+    AutoAligner,
+    generate_anchor_payloads,
+    match_transcript_to_segments,
+    normalize_text,
+    run_alignment_pipeline,
+    transcribe_audio,
+)
+
+__all__ = [
+    "AlignmentRunSummary",
+    "AutoAligner",
+    "attach_anchor",
+    "bulk_ingest_anchors",
+    "delete_anchor",
+    "find_nearest_segment_by_locator",
+    "find_segment_by_time",
+    "generate_anchor_payloads",
+    "get_segments_between_times",
+    "list_book_anchors",
+    "list_chapter_anchors",
+    "match_transcript_to_segments",
+    "normalize_text",
+    "run_alignment_pipeline",
+    "to_anchor_read",
+    "transcribe_audio",
+    "update_anchor",
+]

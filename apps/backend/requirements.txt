@@ -1,0 +1,19 @@
+# ── Core runtime ─────────────────────────────────────────────────────────────
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+sqlalchemy>=2.0.0
+
+# ── Text parsing ──────────────────────────────────────────────────────────────
+pypdf>=4.2.0
+ebooklib>=0.18
+beautifulsoup4>=4.12.0
+
+# ── Audio metadata ────────────────────────────────────────────────────────────
+# Reads duration from MP3, M4A, AAC, OGG without FFmpeg.
+mutagen>=1.47.0
+
+# ── ML / alignment ────────────────────────────────────────────────────────────
+# Large packages (~2 GB). Needed only for POST /alignment/run.
+# Install separately:  pip install -r requirements-ml.txt
+# The backend starts and runs without them; alignment returns 503 if missing.

@@ -1,0 +1,12 @@
+# Optional heavy ML dependencies for automatic audio-text alignment.
+# Install these only if you intend to use the POST /alignment/run endpoint.
+#
+#   pip install -r requirements-ml.txt
+#
+# These packages are large (torch alone is ~2 GB). They load lazily, so the
+# backend starts and runs normally without them — alignment routes will return
+# 503 if called without them installed.
+faster-whisper>=1.1.0
+sentence-transformers>=3.0.0
+torch>=2.2.0
+numpy>=1.26.0
