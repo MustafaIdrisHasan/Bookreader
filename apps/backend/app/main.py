@@ -12,7 +12,7 @@ from fastapi.responses import Response
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.base import BaseHTTPMiddleware
 
-from app.api.routes import alignment, anchors, health, library, reader
+from app.api.routes import alignment, anchors, health, library, reader, tts
 from app.db.base import Base
 from app.db.session import engine
 from app import models  # noqa: F401
@@ -74,6 +74,7 @@ app.include_router(library.router)
 app.include_router(reader.router)
 app.include_router(anchors.router)
 app.include_router(alignment.router)
+app.include_router(tts.router)
 
 app.mount("/storage", StaticFiles(directory=str(STORAGE_PATH)), name="storage")
 
