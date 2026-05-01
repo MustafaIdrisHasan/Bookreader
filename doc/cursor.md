@@ -127,7 +127,7 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - Completed end-to-end verification and polish: fixed API error surfacing, NaN input validation, source_type tracking, event listener churn in timeline, unstable callback deps; added Auto-Align button to sync editor, improved book-details modal, polished all empty/error/success states across library, reader, and sync editor
 - Phase 9 product polish and packaging readiness: active sidebar nav with state, live-status settings page, sync status in audio controls, FastAPI lifespan migration, mutagen for MP3/M4A duration, split core/ML requirements, Tauri v2 scaffold (tauri.conf.json + Rust project), complete README rewrite, comprehensive SETUP.md
 - Phase 9.5 visual refresh: implemented cohesive editorial design system (cream/charcoal/coral), restyled all 18 frontend files, added Tailwind design tokens, Inter font via next/font, Georgia serif headings, warm shadows, coral read-along highlight, charcoal sidebar + chapter nav + sync editor header
-- Visual consistency audit: fixed PDF/EPUB reader panes (removed all slate/hardcoded-hex/cold-shadow remnants, updated EPUB inline read-along CSS to coral, updated EPUB theme colors to cream-50/charcoal-900), verified zero old style classes remain across entire frontend, verified all routes/imports/API wiring, created `docs/design/UI-REFERENCE.md` design system reference with saved mockup image
+- Visual consistency audit: fixed PDF/EPUB reader panes (removed all slate/hardcoded-hex/cold-shadow remnants, updated EPUB inline read-along CSS to coral, updated EPUB theme colors to cream-50/charcoal-900), verified zero old style classes remain across entire frontend, verified all routes/imports/API wiring, created `doc/design/UI-REFERENCE.md` design system reference with saved mockup image
 - Phase 10 desktop packaging: PyInstaller backend binary with hidden imports, Tauri sidecar launch with STORAGE_PATH env, static Next.js export with query-param reader routing, native file dialog integration, path-based import endpoint, application icons for all platforms
 - Built the Phase 5 backend timing-anchor foundation
 - Added `SegmentTimingAnchor` persistence and relationships to books, audio assets, and text segments
@@ -182,9 +182,9 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/desktop/features/sync-editor/AnchorTimeline.tsx` — coral markers
 - `apps/desktop/features/sync-editor/SegmentList.tsx` — cream table
 - `apps/desktop/features/sync-editor/AnchorControls.tsx` — coral controls
-- `docs/design/UI-REFERENCE.md` *(new)* — design system reference
-- `docs/design/ui-reference.png` *(new)* — saved mockup image
-- `docs/phases/phase-9-visual-refresh-and-run-readiness.md` *(new)*
+- `doc/design/UI-REFERENCE.md` *(new)* — design system reference
+- `doc/design/ui-reference.png` *(new)* — saved mockup image
+- `doc/phases/phase-9-visual-refresh-and-run-readiness.md` *(new)*
 
 ### Phase 9 additions
 - `apps/desktop/app/(app)/layout.tsx`
@@ -202,8 +202,8 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/backend/requirements.txt`
 - `apps/backend/requirements-ml.txt` *(new)*
 - `README.md`
-- `docs/SETUP.md`
-- `docs/phases/phase-9-polish-and-packaging.md` *(new)*
+- `doc/SETUP.md`
+- `doc/phases/phase-9-polish-and-packaging.md` *(new)*
 
 ### Previous phases
 - `apps/desktop/lib/api.ts`
@@ -229,8 +229,8 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/backend/app/services/alignment/anchor_service.py`
 - `apps/desktop/features/reader/segment-utils.ts`
 - `apps/backend/tests/test_anchor_service.py`
-- `docs/phases/phase-5-agent-1-backend-anchors.md`
-- `docs/phases/phase-5-verification.md`
+- `doc/phases/phase-5-agent-1-backend-anchors.md`
+- `doc/phases/phase-5-verification.md`
 - `apps/desktop/features/reader/use-read-along-controller.ts`
 - `apps/desktop/features/reader/components/reader-audio-controls.tsx`
 - `apps/desktop/features/reader/reader-client.tsx`
@@ -239,8 +239,8 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/desktop/features/reader/components/pdf-reader-pane.tsx`
 - `apps/desktop/features/reader/components/epub-reader-pane.tsx`
 - `apps/desktop/app/globals.css`
-- `docs/phases/phase-6-agent-2-frontend-readalong.md`
-- `docs/phases/phase-6-verification.md`
+- `doc/phases/phase-6-agent-2-frontend-readalong.md`
+- `doc/phases/phase-6-verification.md`
 - `apps/desktop/app/(app)/sync/page.tsx`
 - `apps/desktop/features/sync-editor/SyncEditorPage.tsx`
 - `apps/desktop/features/sync-editor/AnchorTimeline.tsx`
@@ -248,7 +248,7 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/desktop/features/sync-editor/AnchorControls.tsx`
 - `apps/desktop/features/sync-editor/use-anchor-editor.ts`
 - `apps/desktop/features/sync-editor/anchor-editor-utils.ts`
-- `docs/phases/phase-7-manual-sync-editor.md`
+- `doc/phases/phase-7-manual-sync-editor.md`
 - `apps/backend/app/api/routes/alignment.py`
 - `apps/backend/app/services/alignment/__init__.py`
 - `apps/backend/app/services/alignment/auto_alignment/__init__.py`
@@ -264,8 +264,8 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/backend/tests/test_auto_alignment.py`
 - `apps/backend/scripts/run_alignment.py`
 - `apps/backend/requirements.txt`
-- `docs/phases/phase-8-automatic-alignment.md`
-- `cursor.md`
+- `doc/phases/phase-8-automatic-alignment.md`
+- `doc/cursor.md`
 
 ## Files Created
 
@@ -273,25 +273,25 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/backend/booksync_backend.spec`
 - `apps/backend/build_backend.py`
 - `apps/desktop/src-tauri/capabilities/default.json`
-- `docs/phases/phase-10-desktop-packaging.md`
+- `doc/phases/phase-10-desktop-packaging.md`
 - `apps/backend/app/models/segment_timing_anchor.py`
 - `apps/backend/app/schemas/alignment.py`
 - `apps/backend/app/api/routes/anchors.py`
 - `apps/backend/app/services/alignment/anchor_service.py`
 - `apps/backend/tests/test_anchor_service.py`
-- `docs/phases/phase-5-agent-1-backend-anchors.md`
-- `docs/phases/phase-5-verification.md`
+- `doc/phases/phase-5-agent-1-backend-anchors.md`
+- `doc/phases/phase-5-verification.md`
 - `apps/desktop/features/reader/use-read-along-controller.ts`
 - `apps/desktop/features/reader/components/reader-audio-controls.tsx`
-- `docs/phases/phase-6-agent-2-frontend-readalong.md`
-- `docs/phases/phase-6-verification.md`
+- `doc/phases/phase-6-agent-2-frontend-readalong.md`
+- `doc/phases/phase-6-verification.md`
 - `apps/desktop/features/sync-editor/SyncEditorPage.tsx`
 - `apps/desktop/features/sync-editor/AnchorTimeline.tsx`
 - `apps/desktop/features/sync-editor/SegmentList.tsx`
 - `apps/desktop/features/sync-editor/AnchorControls.tsx`
 - `apps/desktop/features/sync-editor/use-anchor-editor.ts`
 - `apps/desktop/features/sync-editor/anchor-editor-utils.ts`
-- `docs/phases/phase-7-manual-sync-editor.md`
+- `doc/phases/phase-7-manual-sync-editor.md`
 - `apps/backend/app/api/routes/alignment.py`
 - `apps/backend/app/services/alignment/auto_alignment/__init__.py`
 - `apps/backend/app/services/alignment/auto_alignment/transcription.py`
@@ -301,7 +301,7 @@ Phase 10 desktop packaging is complete. The application can now be built as a di
 - `apps/backend/app/services/alignment/auto_alignment/alignment_pipeline.py`
 - `apps/backend/tests/test_auto_alignment.py`
 - `apps/backend/scripts/run_alignment.py`
-- `docs/phases/phase-8-automatic-alignment.md`
+- `doc/phases/phase-8-automatic-alignment.md`
 
 ## Components Created
 
@@ -328,19 +328,19 @@ Extend existing `TextSegment` and `SegmentTimingAnchor` models to support senten
 
 ## Phase Reports
 
-- `docs/phases/phase-10-desktop-packaging.md`
-- `docs/phases/phase-10-prep.md`
-- `docs/phases/phase-9-visual-refresh-and-run-readiness.md`
-- `docs/phases/phase-9-polish-and-packaging.md`
-- `docs/phases/final-e2e-verification.md`
-- `docs/phases/phase-4-agent-2-frontend-segments.md`
-- `docs/phases/phase-5-agent-2-frontend-anchors.md`
-- `docs/phases/phase-5-agent-1-backend-anchors.md`
-- `docs/phases/phase-5-verification.md`
-- `docs/phases/phase-6-agent-2-frontend-readalong.md`
-- `docs/phases/phase-6-verification.md`
-- `docs/phases/phase-7-manual-sync-editor.md`
-- `docs/phases/phase-8-automatic-alignment.md`
+- `doc/phases/phase-10-desktop-packaging.md`
+- `doc/phases/phase-10-prep.md`
+- `doc/phases/phase-9-visual-refresh-and-run-readiness.md`
+- `doc/phases/phase-9-polish-and-packaging.md`
+- `doc/phases/final-e2e-verification.md`
+- `doc/phases/phase-4-agent-2-frontend-segments.md`
+- `doc/phases/phase-5-agent-2-frontend-anchors.md`
+- `doc/phases/phase-5-agent-1-backend-anchors.md`
+- `doc/phases/phase-5-verification.md`
+- `doc/phases/phase-6-agent-2-frontend-readalong.md`
+- `doc/phases/phase-6-verification.md`
+- `doc/phases/phase-7-manual-sync-editor.md`
+- `doc/phases/phase-8-automatic-alignment.md`
 
 ## Cursor Instructions
 

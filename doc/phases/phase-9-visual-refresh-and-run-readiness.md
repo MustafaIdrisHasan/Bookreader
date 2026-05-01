@@ -65,8 +65,8 @@ The adaptation is desktop-first — no mobile-only patterns were adopted. The da
 ### Design reference (final pass)
 | File | Change |
 |---|---|
-| `docs/design/UI-REFERENCE.md` | Comprehensive design system reference with color tokens, typography, patterns, forbidden patterns |
-| `docs/design/ui-reference.png` | Saved copy of the inspiration mockup |
+| `doc/design/UI-REFERENCE.md` | Comprehensive design system reference with color tokens, typography, patterns, forbidden patterns |
+| `doc/design/ui-reference.png` | Saved copy of the inspiration mockup |
 | `features/reader/components/pdf-reader-pane.tsx` | Removed all slate/hardcoded-hex/cold-shadow remnants |
 | `features/reader/components/epub-reader-pane.tsx` | Updated EPUB theme colors, read-along highlight to coral, removed all old style remnants |
 
@@ -196,12 +196,12 @@ A full audit was performed after the initial visual refresh:
 
 ### Design reference created
 
-`docs/design/UI-REFERENCE.md` — comprehensive design system document with:
+`doc/design/UI-REFERENCE.md` — comprehensive design system document with:
 - Full color token table with hex values and usage rules
 - Typography hierarchy with exact class patterns
 - Surface, card, button, input, and navigation patterns
 - Forbidden patterns checklist
-- Reference image saved at `docs/design/ui-reference.png`
+- Reference image saved at `doc/design/ui-reference.png`
 
 ---
 

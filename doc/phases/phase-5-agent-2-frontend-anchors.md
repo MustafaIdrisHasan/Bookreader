@@ -24,7 +24,7 @@ Added anchor types, optional anchor loading, anchor lookup state, timestamp help
 - The reader now optionally requests `GET /books/{id}/anchors` using the existing resilient optional fetch helper.
 
 ## Files Created
-- `docs/phases/phase-5-agent-2-frontend-anchors.md`
+- `doc/phases/phase-5-agent-2-frontend-anchors.md`
 
 ## Files Modified
 - `apps/desktop/features/reader/types.ts`
@@ -32,7 +32,7 @@ Added anchor types, optional anchor loading, anchor lookup state, timestamp help
 - `apps/desktop/features/reader/reader-client.tsx`
 - `apps/desktop/features/reader/components/pdf-reader-pane.tsx`
 - `apps/desktop/features/reader/components/epub-reader-pane.tsx`
-- `cursor.md`
+- `doc/cursor.md`
 
 ## Architectural Notes
 - Anchor loading is optional and does not block reader startup.

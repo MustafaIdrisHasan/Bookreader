@@ -145,4 +145,4 @@ New tests for:
 
 - `apps/desktop/features/reader/segment-utils.ts` — normalization fix
 - `apps/backend/tests/test_anchor_service.py` — new tests
-- `docs/phases/phase-5-verification.md` — this report
+- `doc/phases/phase-5-verification.md` — this report

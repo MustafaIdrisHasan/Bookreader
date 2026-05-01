@@ -25,7 +25,7 @@ Added a segment-aware reader state model, optional segment API fetching, normali
 
 ## Files Created
 - `apps/desktop/features/reader/segment-utils.ts`
-- `docs/phases/phase-4-agent-2-frontend-segments.md`
+- `doc/phases/phase-4-agent-2-frontend-segments.md`
 
 ## Files Modified
 - `apps/desktop/features/reader/types.ts`
@@ -34,7 +34,7 @@ Added a segment-aware reader state model, optional segment API fetching, normali
 - `apps/desktop/features/reader/components/pdf-reader-pane.tsx`
 - `apps/desktop/features/reader/components/epub-reader-pane.tsx`
 - `apps/desktop/lib/api.ts`
-- `cursor.md`
+- `doc/cursor.md`
 
 ## Architectural Notes
 - Segment loading is best-effort and does not block reader startup.

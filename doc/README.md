@@ -1,0 +1,13 @@
+# BookSync documentation
+
+All project docs live under `doc/` (setup, design, phase history, and tooling notes).
+
+| Resource | Description |
+| --- | --- |
+| [SETUP.md](SETUP.md) | Full setup: Python/Node, optional ML, env vars, troubleshooting |
+| [IMPROVEMENTS.md](IMPROVEMENTS.md) | Improvement backlog and notes |
+| [cursor.md](cursor.md) | Cursor AI / agent context for this repo |
+| [design/](design/) | UI reference, tokens, and design assets |
+| [phases/](phases/) | Phase reports, verification, and implementation history |
+
+The repository root [README.md](../README.md) stays the short overview and quick start.

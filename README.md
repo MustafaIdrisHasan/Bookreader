@@ -33,13 +33,16 @@ storage/            Local files — gitignored except .gitkeep
   books/            Imported PDFs and EPUBs
   audio/            Imported audio files
   covers/           Cover images
-docs/
+doc/
+  README.md         Documentation index (see doc/ first)
   SETUP.md          Full setup guide
+  IMPROVEMENTS.md   Improvement notes
+  cursor.md         Project context for Cursor AI
+  design/           UI reference and assets
   phases/           Phase reports and verification docs
 scripts/
   dev.ps1           Prereq check (Windows/PowerShell)
   lint.ps1          Frontend lint
-cursor.md           Project context for Cursor AI
 ```
 
 ## Quick start (development)

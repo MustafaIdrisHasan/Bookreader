@@ -31,7 +31,7 @@ Added a lightweight read-along controller, a minimal in-reader audio transport, 
 ## Files Created
 - `apps/desktop/features/reader/use-read-along-controller.ts`
 - `apps/desktop/features/reader/components/reader-audio-controls.tsx`
-- `docs/phases/phase-6-agent-2-frontend-readalong.md`
+- `doc/phases/phase-6-agent-2-frontend-readalong.md`
 
 ## Files Modified
 - `apps/desktop/features/reader/reader-client.tsx`
@@ -40,7 +40,7 @@ Added a lightweight read-along controller, a minimal in-reader audio transport, 
 - `apps/desktop/features/reader/components/pdf-reader-pane.tsx`
 - `apps/desktop/features/reader/components/epub-reader-pane.tsx`
 - `apps/desktop/app/globals.css`
-- `cursor.md`
+- `doc/cursor.md`
 
 ## DOM Highlight Strategy
 - EPUB: imperatively sets `data-readalong-active="true"` on actual segment-tagged block elements inside the EPUB iframe and injects a tiny stylesheet into the iframe document.

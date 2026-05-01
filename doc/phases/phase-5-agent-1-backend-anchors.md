@@ -67,8 +67,8 @@ Added:
 - `apps/backend/app/main.py`
 - `apps/backend/app/services/alignment/__init__.py`
 - `apps/backend/app/services/alignment/anchor_service.py`
-- `docs/phases/phase-5-agent-1-backend-anchors.md`
-- `cursor.md`
+- `doc/phases/phase-5-agent-1-backend-anchors.md`
+- `doc/cursor.md`
 
 ## Notes
 

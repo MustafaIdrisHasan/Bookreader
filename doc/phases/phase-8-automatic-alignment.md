@@ -28,7 +28,7 @@ The editor and reader reuse the existing anchor endpoints, so newly generated an
 - `apps/backend/app/services/alignment/auto_alignment/alignment_pipeline.py`
 - `apps/backend/scripts/run_alignment.py`
 - `apps/backend/tests/test_auto_alignment.py`
-- `docs/phases/phase-8-automatic-alignment.md`
+- `doc/phases/phase-8-automatic-alignment.md`
 
 ## Dependencies Added
 

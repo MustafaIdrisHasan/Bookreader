@@ -1,6 +1,6 @@
 # BookSync UI Design Reference
 
-> Reference image: `docs/design/ui-reference.png`
+> Reference image: `doc/design/ui-reference.png`
 
 This document defines the visual language for all BookSync UI work. Every new component or restyled screen must be checked against these rules.
 
@@ -250,4 +250,4 @@ Do NOT use:
 | `app/globals.css` | Base styles, read-along highlight, scrollbar |
 | `app/layout.tsx` | Inter font loading |
 | `app/(app)/layout.tsx` | Sidebar shell |
-| Reference image | `docs/design/ui-reference.png` |
+| Reference image | `doc/design/ui-reference.png` |

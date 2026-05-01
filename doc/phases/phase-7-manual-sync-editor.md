@@ -40,7 +40,7 @@ The editor is composed of:
 - `apps/desktop/features/sync-editor/AnchorControls.tsx`
 - `apps/desktop/features/sync-editor/use-anchor-editor.ts`
 - `apps/desktop/features/sync-editor/anchor-editor-utils.ts`
-- `docs/phases/phase-7-manual-sync-editor.md`
+- `doc/phases/phase-7-manual-sync-editor.md`
 
 ## Backend Changes
 

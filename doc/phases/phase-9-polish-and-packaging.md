@@ -27,7 +27,7 @@ Known gaps entering Phase 9:
 - `requirements.txt` bundled large ML packages with the core install
 - Tauri scaffold was a single README file with no working config
 - README.md was outdated (listed library UI as "pending")
-- `docs/SETUP.md` was missing ML dependency notes, environment variables, and troubleshooting
+- `doc/SETUP.md` was missing ML dependency notes, environment variables, and troubleshooting
 
 ---
 
@@ -118,7 +118,7 @@ Known gaps entering Phase 9:
 - Environment variables reference
 - Status table showing ✅ / 🔧 / ⏳ for all major features
 
-#### `docs/SETUP.md` — comprehensive expansion
+#### `doc/SETUP.md` — comprehensive expansion
 - Prerequisites table (Node, Python, Rust)
 - Core install vs ML install separation
 - ML package size table with purpose notes
@@ -169,7 +169,7 @@ None required in this phase — the prior end-to-end verification pass had alrea
 | `apps/backend/app/services/audio/metadata.py` | mutagen support for MP3/M4A duration |
 | `apps/backend/requirements.txt` | Removed ML packages, added mutagen, added comments |
 | `README.md` | Complete rewrite |
-| `docs/SETUP.md` | Comprehensive expansion |
+| `doc/SETUP.md` | Comprehensive expansion |
 
 ---
 

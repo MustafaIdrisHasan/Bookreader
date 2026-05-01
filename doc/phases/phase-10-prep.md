@@ -141,4 +141,4 @@ Report any mismatch or failure at the step where it occurred. Do not proceed to 
 
 - [Tauri v2: Embedding External Binaries (Sidecars)](https://v2.tauri.app/develop/sidecar/)
 - [Tauri v2: @tauri-apps/plugin-dialog](https://tauri.app/reference/javascript/dialog/)
-- Phase 9 report: `docs/phases/phase-9-polish-and-packaging.md`
+- Phase 9 report: `doc/phases/phase-9-polish-and-packaging.md`
