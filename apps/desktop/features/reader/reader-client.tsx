@@ -522,22 +522,32 @@ export function ReaderClient({ bookId }: { bookId: string }) {
         tts.supported
           ? {
               available: true,
+              ready: tts.ready,
+              loadingEngines: tts.loadingEngines,
               speaking: tts.speaking,
               paused: tts.paused,
+              loading: tts.loading,
               progress: tts.progress,
+              error: tts.error,
+              engines: tts.engines,
+              engineId: tts.engineId,
               voices: tts.voices,
               voiceId: tts.voiceId,
               rate: tts.rate,
               pitch: tts.pitch,
               volume: tts.volume,
+              piperRecommendedVoices: tts.piperRecommendedVoices,
+              piperDownloadingId: tts.piperDownloadingId,
               onSpeak: onTtsSpeak,
               onToggle: tts.toggle,
               onStop: tts.stop,
               onSkip: tts.skip,
+              onEngineChange: tts.setEngineId,
               onVoiceChange: tts.setVoiceId,
               onRateChange: tts.setRate,
               onPitchChange: tts.setPitch,
               onVolumeChange: tts.setVolume,
+              onDownloadPiperVoice: tts.downloadPiperVoice,
             }
           : undefined
       }

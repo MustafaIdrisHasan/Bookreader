@@ -84,6 +84,28 @@ Without them, **`GET /tts/engines`** still runs but engines report **`available:
 
 **Frontend integration status:** the reader still uses **browser** speech for read-aloud. Calling **`POST /tts/synthesize`** from the UI (e.g. `<audio>` element with skip/seek) is a natural next step if you want Piper/Edge in-app.
 
+## Frontend: unified read-aloud (system + Piper + Edge)
+
+The reader now drives all three engines through one controller. Storage key bumped to **`booksync.tts.prefs.v2`** (engine, per-engine voice, rate, pitch, volume).
+
+- **`apps/desktop/features/reader/use-tts-controller.ts`** — single hook, **`engineId: 'system' | 'edge' | 'piper'`**.
+  - On mount, fetches **`GET /tts/engines`** and merges results with browser **`speechSynthesis`** voices.
+  - **`system`** path: unchanged (**`SpeechSynthesisUtterance`** + char-offset skip).
+  - **`edge`** / **`piper`** path: **`POST /tts/synthesize`** → audio Blob → **`HTMLAudioElement`** play, with true **`currentTime`**-based skip ±10 s, real pause/resume/stop, and **`timeupdate`**-driven progress.
+  - **`downloadPiperVoice(id)`** wraps **`POST /tts/piper/download`**, then refreshes engines.
+  - Per-engine voice memory: switching engines preserves each engine's last selection.
+  - Surface state added: **`loadingEngines`**, **`loading`**, **`error`**, **`piperRecommendedVoices`**, **`piperDownloadingId`**.
+- **`apps/desktop/features/reader/components/reader-audio-controls.tsx`**
+  - Wider Voice popover (340 px) with three engine pills (System / Edge / Piper); pills disable when engine reports **`available: false`** and show an install-hint tooltip.
+  - Voice **`<select>`** is **`<optgroup>`**-grouped by language, English-first.
+  - Piper section lists curated voices with per-row **Download** button (spinner while downloading) and an *Installed* badge after success; an amber notice appears if the **`piper`** package isn't installed.
+  - Inline error banner for synth/download failures; **`aria-label`** / **`aria-live`** on transport buttons and progress.
+- **`apps/desktop/features/reader/reader-client.tsx`** — passes the new fields (engines, downloads, error) into the panel.
+
+**Dependencies (still optional):** **`apps/backend/requirements-tts.txt`** ships with **`edge-tts>=6.1.0`** and **`piper-tts>=1.2.0`** so backends can be enabled in one command.
+
+**Verified:** **`npm run build`** in **`apps/desktop`** is clean; **`/tts/engines`** returns the curated Piper recommendations even without the optional packages installed.
+
 ## How the project was run (dev smoke)
 
 Typical two-terminal flow from the root **`README.md`**:
@@ -95,9 +117,11 @@ URLs: app **`http://localhost:3000`**, API **`http://localhost:8000`**, Swagger 
 
 ## Follow-ups (from session discussion)
 
-- Wire **Piper** and/or **Edge** synthesis into the reader UI (unified engine tabs, audio element, progress/seek).
-- Add **`requirements-tts.txt`** (optional) listing **`edge-tts`** and **`piper-tts`** for one-line installs.
-- Validate **Piper** **`PiperVoice.synthesize`** arguments against the installed **`piper-tts`** version (API drift across versions).
+- ~~Wire **Piper** and/or **Edge** synthesis into the reader UI~~ — **shipped** (engine tabs, audio element, true seek).
+- ~~Add **`requirements-tts.txt`**~~ — **shipped**.
+- Validate **Piper** **`PiperVoice.synthesize`** arguments against the installed **`piper-tts`** version (API drift across versions). The current code wraps the call with a **`TypeError`** fallback to the no-keyword form, but a real install + smoke test is still needed.
+- Settings page entry to surface engine/voice selection outside the reader header (currently only reachable while a book is open).
+- Keyboard shortcut audit (space = play/pause, ←/→ = skip) — handoff item #7.
 
 ---
 

@@ -1,0 +1,11 @@
+# Optional dependencies for the /tts/* read-aloud routes.
+# Install one or both — the rest of the backend works without them.
+#
+#   pip install -r requirements-tts.txt
+#
+# edge-tts: free Microsoft Edge online neural voices (300+ voices, no API key, requires internet).
+edge-tts>=6.1.0
+
+# piper-tts: fully offline neural voices. Voice models (~30-80 MB each) download on demand
+# from the Voice settings panel into storage/tts/piper/.
+piper-tts>=1.2.0
